@@ -3,5 +3,6 @@
   "baseFontSize": 16,
   "cssTheme": "Red Graphite",
   "textFontFamily": "Inter",
-  "interfaceFontFamily": ""
+  "interfaceFontFamily": "",
+  "showRibbon": true
 }
